@@ -1,0 +1,7 @@
+# Las fuentes del portal son código de la aplicación, aunque se publiquen desde docs/
+docs/index.html -linguist-documentation
+docs/css/styles.css -linguist-documentation
+docs/js/app.js -linguist-documentation
+
+# Archivo de distribución autocontenido derivado del código del portal
+demo-sin-instalar.html linguist-generated

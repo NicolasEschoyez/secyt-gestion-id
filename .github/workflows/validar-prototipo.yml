@@ -1,0 +1,25 @@
+name: Verificar prototipo
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener repositorio
+        uses: actions/checkout@v4
+      - name: Verificar sintaxis JavaScript
+        run: node --check docs/js/app.js
+      - name: Comprobar recursos y rutas del portal
+        run: |
+          test -f docs/index.html
+          test -f docs/css/styles.css
+          test -f docs/js/app.js
+          test -f docs/assets/utn.png
+          test -f docs/assets/secyt.png
+          test -f documentacion/informe-final.pdf
+          test -f demo-sin-instalar.html
+          grep -q 'href="css/styles.css"' docs/index.html
+          grep -q 'src="js/app.js"' docs/index.html

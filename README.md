@@ -92,6 +92,23 @@ También se incluye [`demo-sin-instalar.html`](demo-sin-instalar.html), una vers
 
 **Funcionamiento:** frontend estático desarrollado con HTML, CSS y JavaScript. Los registros de prueba se guardan en el almacenamiento local de ese navegador (`localStorage`); la selección de sesión usa `sessionStorage`. No hay API, servidor, base de datos compartida ni credenciales reales. **No ingreses información personal o institucional sensible.**
 
+### Organización del código
+
+El código del prototipo se mantiene separado por responsabilidad para facilitar su lectura y mantenimiento:
+
+```text
+docs/
+├── index.html          # Entrada del portal
+├── css/
+│   └── styles.css      # Presentación visual
+├── js/
+│   └── app.js          # Interacciones y lógica de demostración
+├── assets/             # Recursos gráficos
+└── capturas/           # Imágenes para la documentación
+```
+
+El archivo [`demo-sin-instalar.html`](demo-sin-instalar.html) es una **copia autocontenida para distribución**, no el código fuente que se mantiene y edita. Las funciones de acceso y persistencia siguen siendo simuladas.
+
 ### Publicación opcional con GitHub Pages
 
 El sitio está preparado dentro de `docs/`. Para alojar la demo públicamente:
