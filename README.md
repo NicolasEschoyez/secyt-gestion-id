@@ -8,7 +8,7 @@ Ingeniería en Sistemas de Información · UTN Facultad Regional San Francisco �
 ![Proyecto académico](https://img.shields.io/badge/Proyecto-acad%C3%A9mico-24364B?style=flat-square)
 ![BPMN](https://img.shields.io/badge/Modelado-BPMN-0F766E?style=flat-square)
 ![UML](https://img.shields.io/badge/An%C3%A1lisis-UML-4F46E5?style=flat-square)
-![Tecnologías del prototipo](https://img.shields.io/badge/Prototipo-HTML%20%7C%20CSS%20%7C%20JavaScript-EA580C?style=flat-square)
+![Frontend](https://img.shields.io/badge/Prototipo-HTML%20%7C%20CSS%20%7C%20JavaScript-EA580C?style=flat-square)
 
 **De entrevistas y relevamiento de procesos a modelos de análisis y un prototipo web interactivo.**
 
@@ -24,9 +24,9 @@ El trabajo analiza la gestión de **proyectos de Investigación y Desarrollo (PI
 
 Durante el relevamiento se identificaron dificultades asociadas a información distribuida entre planillas y sistemas, duplicación de registros y actualizaciones manuales. El objetivo fue **comprender los procedimientos existentes y especificar una solución propuesta**, sin asumir que reemplazaría sistemas institucionales en uso.
 
-## 02 · Qué desarrollamos
+## 02 · Desarrollo del proyecto
 
-Seguimos un recorrido de análisis de sistemas, desde las necesidades de los participantes hasta una representación visual de la solución.
+Desarrollé el análisis del sistema desde el relevamiento de necesidades y procesos hasta la elaboración de modelos y un prototipo web interactivo.
 
 | Etapa | Entregable | Qué documenta |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ El portal permite recorrer una **demostración de interfaz con perfiles diferenc
 
 ### Ejecutarlo en tu computadora
 
-1. Descargá el repositorio como archivo ZIP desde GitHub y extraé su contenido.
+1. En GitHub, seleccioná **Code → Download ZIP** y extraé el contenido.
 2. Abrí [`docs/index.html`](docs/index.html) con tu navegador.
 3. Seleccioná **Personal SeCyT**, **Director** o **Investigador**.
 4. Usá el botón **Completar** o ingresá la clave de prueba **`Demo2026`**.
@@ -90,14 +90,14 @@ El portal permite recorrer una **demostración de interfaz con perfiles diferenc
 
 También se incluye [`demo-sin-instalar.html`](demo-sin-instalar.html), una versión autocontenida del portal que se puede abrir directamente.
 
-**Funcionamiento:** interfaz web estática desarrollada con HTML, CSS y JavaScript. Los registros de prueba se guardan en el almacenamiento local de ese navegador (`localStorage`); la selección de sesión usa `sessionStorage`. No hay API, servidor, base de datos compartida ni credenciales reales. **No ingreses información personal o institucional sensible.**
+**Funcionamiento:** frontend estático desarrollado con HTML, CSS y JavaScript. Los registros de prueba se guardan en el almacenamiento local de ese navegador (`localStorage`); la selección de sesión usa `sessionStorage`. No hay API, servidor, base de datos compartida ni credenciales reales. **No ingreses información personal o institucional sensible.**
 
 ### Publicación opcional con GitHub Pages
 
 El sitio está preparado dentro de `docs/`. Para alojar la demo públicamente:
 
-1. Entrá en la **configuración del repositorio** y buscá la sección **Pages**.
-2. En **Compilación y publicación**, elegí la opción **Publicar desde una rama**.
+1. Abrí **Settings → Pages** en este repositorio.
+2. En **Build and deployment**, elegí **Deploy from a branch**.
 3. Seleccioná la rama `main` y la carpeta **`/docs`**; después guardá los cambios.
 4. GitHub te mostrará la URL pública cuando termine la publicación.
 
@@ -129,14 +129,6 @@ Los cuatro casos de uso desarrollados en el modelo de análisis fueron:
 - **Modelado:** BPMN y UML (casos de uso, clases, comunicación y secuencia).
 - **Prototipado:** HTML5, CSS3 y JavaScript, sin dependencias para ejecutar el portal.
 - **Presentación de resultados:** informe técnico, diagramas, descripciones de casos de uso y capturas de pantalla.
-
-## 06 · Equipo y contexto
-
-Trabajo práctico integrador realizado en equipo para **Análisis de Sistemas de Información (UTN FRSFCO, 2026)**.
-
-**Integrantes:** Juan Algarbe, Nicolás Eschoyez y Agustín Eschoyez.
-
-El repositorio presenta un **trabajo colaborativo académico**; no atribuye la totalidad de los entregables a una sola persona. Los modelos son parte de una propuesta de análisis y sus reglas y supuestos requerirían validación institucional antes de implementarse.
 
 ---
 
