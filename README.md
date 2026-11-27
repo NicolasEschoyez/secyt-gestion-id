@@ -1,0 +1,146 @@
+<div align="center">
+
+# SeCyT · Gestión de proyectos y grupos de I+D
+
+**Proyecto integrador de Análisis de Sistemas de Información**  
+Ingeniería en Sistemas de Información · UTN Facultad Regional San Francisco · 2026
+
+![Proyecto académico](https://img.shields.io/badge/Proyecto-acad%C3%A9mico-24364B?style=flat-square)
+![BPMN](https://img.shields.io/badge/Modelado-BPMN-0F766E?style=flat-square)
+![UML](https://img.shields.io/badge/An%C3%A1lisis-UML-4F46E5?style=flat-square)
+![Frontend](https://img.shields.io/badge/Prototipo-HTML%20%7C%20CSS%20%7C%20JavaScript-EA580C?style=flat-square)
+
+**De entrevistas y relevamiento de procesos a modelos de análisis y un prototipo web interactivo.**
+
+</div>
+
+> [!IMPORTANT]
+> **Proyecto académico no oficial.** Se elaboró como propuesta para la asignatura Análisis de Sistemas de Información. No es un sistema implementado ni operado por SeCyT/UTN. La información del prototipo es ficticia, el acceso es simulado y no existe una base de datos ni una autenticación institucional reales.
+
+![Vista de listado de grupos de I+D](docs/capturas/listado-grupos.png)
+
+## 01 · El problema
+
+El trabajo analiza la gestión de **proyectos de Investigación y Desarrollo (PID)** y **grupos de I+D** en el ámbito de la Secretaría de Ciencia y Tecnología (SeCyT) de la UTN Facultad Regional San Francisco.
+
+Durante el relevamiento se identificaron dificultades asociadas a información distribuida entre planillas y sistemas, duplicación de registros y actualizaciones manuales. El objetivo fue **comprender los procedimientos existentes y especificar una solución propuesta**, sin asumir que reemplazaría sistemas institucionales en uso.
+
+## 02 · Qué desarrollamos
+
+Seguimos un recorrido de análisis de sistemas, desde las necesidades de los participantes hasta una representación visual de la solución.
+
+| Etapa | Entregable | Qué documenta |
+| --- | --- | --- |
+| Relevamiento | Entrevistas y análisis de documentación | Actores, procesos, reglas y necesidades |
+| Modelo de negocio | [Vistas externas](documentacion/diagramas/vistas-externas/) | Seis procesos identificados; dos seleccionados como clave |
+| Modelo de procesos | [BPMN de grupos](documentacion/diagramas/bpmn/bpmn-gestion-grupos-id.png) y [BPMN de proyectos](documentacion/diagramas/bpmn/bpmn-gestion-proyectos-pid.png) | Flujo de actividades, decisiones y comunicaciones |
+| Requerimientos | [Informe técnico (PDF)](documentacion/informe-final.pdf) | Alcance, requisitos funcionales y no funcionales, y decisiones de análisis |
+| Modelo de requisitos | [Casos de uso](documentacion/diagramas/uml/) y [diagrama de clases](documentacion/diagramas/uml/diagrama-de-clases.png) | Funciones, actores y estructura conceptual de información |
+| Modelo de análisis | [Diagramas de comunicación y secuencia](documentacion/diagramas/modelo-analisis/) | Interacciones de cuatro casos de uso |
+| Prototipado | [Portal web](docs/) y [capturas](docs/capturas/) | Experiencia de interacción por perfil de usuario |
+
+### Procesos seleccionados
+
+- **Gestión de proyectos de I+D:** desde la apertura de convocatorias y la formulación de propuestas hasta la comunicación de resoluciones y el seguimiento.
+- **Gestión de grupos de I+D:** solicitud de conformación, revisión, comunicación del resultado y operaciones posteriores de gestión.
+
+### Perfiles considerados
+
+| Perfil | Responsabilidad representada en el análisis |
+| --- | --- |
+| Personal de SeCyT | Registra resultados y resoluciones institucionales, consulta y gestiona trámites administrativos. |
+| Director/a | Presenta solicitudes y propuestas de PID o grupos, y gestiona integrantes mediante los procedimientos previstos. |
+| Investigador/a | Consulta información de proyectos y grupos y su participación, según el alcance propuesto. |
+
+La resolución institucional corresponde a las autoridades competentes: **el sistema propuesto registra o comunica la decisión, no la toma automáticamente**.
+
+## 03 · Prototipo interactivo
+
+El portal permite recorrer una **demostración de interfaz con perfiles diferenciados**, formularios guiados y datos de ejemplo.
+
+<div align="center">
+<table>
+<tr>
+<td width="50%"><img src="docs/capturas/registro-01-datos-generales.png" alt="Registro de grupo: datos generales" /></td>
+<td width="50%"><img src="docs/capturas/registro-02-director-integrantes.png" alt="Registro de grupo: director e integrantes" /></td>
+</tr>
+<tr>
+<td align="center"><sub>Registro de grupos · Datos generales</sub></td>
+<td align="center"><sub>Registro de grupos · Director e integrantes</sub></td>
+</tr>
+<tr>
+<td><img src="docs/capturas/registro-03-documentacion.png" alt="Registro de grupo: documentación" /></td>
+<td><img src="docs/capturas/registro-04-confirmacion.png" alt="Registro de grupo: confirmación" /></td>
+</tr>
+<tr>
+<td align="center"><sub>Documentación</sub></td>
+<td align="center"><sub>Revisión y confirmación</sub></td>
+</tr>
+</table>
+</div>
+
+[Ver las seis capturas](docs/capturas/) · [Abrir vista de detalle de grupo](docs/capturas/detalle-grupo.png)
+
+### Ejecutarlo en tu computadora
+
+1. Descargá el repositorio desde **Code → Download ZIP** y extraelo.
+2. Abrí [`docs/index.html`](docs/index.html) con tu navegador.
+3. Seleccioná **Personal SeCyT**, **Director** o **Investigador**.
+4. Usá el botón **Completar** o ingresá la clave de prueba **`Demo2026`**.
+5. Probá las pantallas y funcionalidades de demostración según el perfil elegido.
+
+También se incluye [`demo-sin-instalar.html`](demo-sin-instalar.html), una versión autocontenida del portal que se puede abrir directamente.
+
+**Funcionamiento:** frontend estático en HTML, CSS y JavaScript. Los registros de prueba se guardan en el almacenamiento local de ese navegador (`localStorage`); la selección de sesión usa `sessionStorage`. No hay API, servidor, base de datos compartida ni credenciales reales. **No ingreses información personal o institucional sensible.**
+
+### Publicación opcional con GitHub Pages
+
+El sitio está preparado dentro de `docs/`. Para alojar la demo públicamente:
+
+1. Abrí **Settings → Pages** en este repositorio.
+2. En **Build and deployment**, elegí **Deploy from a branch**.
+3. Seleccioná la rama `main`, carpeta **`/docs`**, y guardá.
+4. GitHub te mostrará la URL pública cuando termine la publicación.
+
+## 04 · Requisitos y modelos de análisis
+
+El informe desarrolla **ocho requisitos funcionales (RF1–RF8)** relativos al registro de resultados y solicitudes, formulación de proyectos, consultas y gestión de integrantes. También analiza requisitos no funcionales de usabilidad, permisos, trazabilidad, acceso, disponibilidad y otros criterios.
+
+Los cuatro casos de uso desarrollados en el modelo de análisis fueron:
+
+1. Registrar la formulación de un proyecto de I+D — [comunicación](documentacion/diagramas/modelo-analisis/cu1-comunicacion-formulacion-pid.png).
+2. Registrar una propuesta de conformación de un grupo de I+D — [comunicación](documentacion/diagramas/modelo-analisis/cu2-comunicacion-propuesta-grupo.png).
+3. Registrar la rendición de gastos relacionados con un PID — [secuencia](documentacion/diagramas/modelo-analisis/cu3-secuencia-rendicion-gastos.png).
+4. Generar un listado de propuestas para una convocatoria — [secuencia](documentacion/diagramas/modelo-analisis/cu4-secuencia-listado-convocatoria.png).
+
+> Los casos de uso 3 y 4 son ampliaciones del modelo de análisis solicitadas en la asignatura; **no forman parte de RF1–RF8 como requisitos confirmados**.
+
+**Diagramas principales:**
+
+- [BPMN · Gestión de proyectos de I+D](documentacion/diagramas/bpmn/bpmn-gestion-proyectos-pid.png)
+- [BPMN · Gestión de grupos de I+D](documentacion/diagramas/bpmn/bpmn-gestion-grupos-id.png)
+- [Casos de uso · Grupos](documentacion/diagramas/uml/casos-de-uso-grupos.png)
+- [Casos de uso · Proyectos](documentacion/diagramas/uml/casos-de-uso-proyectos.png)
+- [Modelo general de clases](documentacion/diagramas/uml/diagrama-de-clases.png)
+- [Índice completo de anexos](documentacion/README.md)
+
+## 05 · Herramientas utilizadas
+
+- **Análisis de sistemas:** entrevistas, relevamiento, identificación de procesos y especificación de requerimientos (SRS).
+- **Modelado:** BPMN y UML (casos de uso, clases, comunicación y secuencia).
+- **Prototipado:** HTML5, CSS3 y JavaScript, sin dependencias para ejecutar el portal.
+- **Presentación de resultados:** informe técnico, diagramas, descripciones de casos de uso y capturas de pantalla.
+
+## 06 · Equipo y contexto
+
+Trabajo práctico integrador realizado en equipo para **Análisis de Sistemas de Información (UTN FRSFCO, 2026)**.
+
+**Integrantes:** Juan Algarbe, Nicolás Eschoyez y Agustín Eschoyez.
+
+El repositorio presenta un **trabajo colaborativo académico**; no atribuye la totalidad de los entregables a una sola persona. Los modelos son parte de una propuesta de análisis y sus reglas y supuestos requerirían validación institucional antes de implementarse.
+
+---
+
+<div align="center">
+<sub>Proyecto académico · UTN Facultad Regional San Francisco · 2026 · Demostración no oficial</sub>
+</div>
