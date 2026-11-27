@@ -1,0 +1,8 @@
+{
+  "name": "secyt-gestion-id",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pruebas del prototipo académico SeCyT",
+  "scripts": { "test": "playwright test" },
+  "devDependencies": { "@playwright/test": "1.56.1" }
+}

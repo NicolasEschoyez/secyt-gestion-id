@@ -5,3 +5,5 @@ docs/js/app.js -linguist-documentation
 
 # Archivo de distribución autocontenido derivado del código del portal
 demo-sin-instalar.html linguist-generated
+
+docs/js/modules/*.js -linguist-documentation

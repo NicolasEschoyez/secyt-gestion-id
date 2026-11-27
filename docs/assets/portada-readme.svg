@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">SeCyT · Gestión de proyectos y grupos de I+D</title><desc id="d">Proyecto académico de análisis de sistemas</desc>
+<defs><linearGradient id="bg"><stop stop-color="#102030"/><stop offset="1" stop-color="#18354a"/></linearGradient><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#789" stroke-opacity=".11" fill="none"/></pattern></defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/><rect width="1200" height="360" rx="22" fill="url(#g)"/>
+<rect x="60" y="55" width="6" height="250" rx="3" fill="#f37b41"/>
+<text x="100" y="105" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#f69a63">ANÁLISIS DE SISTEMAS · 2026</text>
+<text x="100" y="166" font-family="Arial,sans-serif" font-size="64" font-weight="700" fill="#ffffff">SeCyT</text>
+<text x="100" y="215" font-family="Arial,sans-serif" font-size="30" fill="#ecf4f8">Gestión de proyectos y grupos de I+D</text>
+<text x="100" y="268" font-family="Arial,sans-serif" font-size="19" fill="#b0c6d1">BPMN  ·  UML  ·  Requerimientos  ·  Prototipo web</text>
+<text x="100" y="315" font-family="Arial,sans-serif" font-size="15" fill="#9cb1bf">UTN San Francisco | Proyecto académico no oficial</text>
+<g transform="translate(950 179)" fill="none" stroke-width="3"><circle r="69" stroke="#426374"/><circle r="25" stroke="#ed8855"/><path d="M0-69V-108M69 0h68M0 69v42M-69 0h-56" stroke="#53798b"/><circle cy="-108" r="11" fill="#f38d5d"/><circle cx="137" r="11" fill="#80cad2"/><circle cy="111" r="10" fill="#80cad2"/><circle cx="-125" r="10" fill="#f38d5d"/></g>
+</svg>

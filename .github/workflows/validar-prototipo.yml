@@ -4,22 +4,40 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   verificar:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Obtener repositorio
         uses: actions/checkout@v4
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Verificar sintaxis JavaScript
-        run: node --check docs/js/app.js
-      - name: Comprobar recursos y rutas del portal
+        run: |
+          node --check docs/js/app.js
+          node --check docs/js/modules/config.js
+          node --check docs/js/modules/helpers.js
+      - name: Comprobar archivos y referencias
         run: |
           test -f docs/index.html
           test -f docs/css/styles.css
           test -f docs/js/app.js
+          test -f docs/js/modules/config.js
+          test -f docs/js/modules/helpers.js
           test -f docs/assets/utn.png
           test -f docs/assets/secyt.png
           test -f documentacion/informe-final.pdf
           test -f demo-sin-instalar.html
-          grep -q 'href="css/styles.css"' docs/index.html
-          grep -q 'src="js/app.js"' docs/index.html
+          grep -q 'type="module" src="js/app.js"' docs/index.html
+      - name: Instalar dependencias de pruebas
+        run: npm install --no-audit --no-fund
+      - name: Instalar Chromium para Playwright
+        run: npx playwright install --with-deps chromium
+      - name: Ejecutar pruebas de interfaz
+        run: npm test

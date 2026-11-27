@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/portada-readme.svg" width="100%" alt="Portada del proyecto SeCyT: gestión de proyectos y grupos de I+D"/>
+
 # SeCyT · Gestión de proyectos y grupos de I+D
 
 **Proyecto integrador de Análisis de Sistemas de Información**  
@@ -84,15 +86,15 @@ El portal permite recorrer una **demostración de interfaz con perfiles diferenc
 
 ### Ejecutarlo en tu computadora
 
-1. En GitHub, seleccioná **Code → Download ZIP** y extraé el contenido.
-2. Abrí [`docs/index.html`](docs/index.html) con tu navegador.
-3. Seleccioná **Personal SeCyT**, **Director** o **Investigador**.
-4. Usá el botón **Completar** o ingresá la clave de prueba **`Demo2026`**.
-5. Probá las pantallas y funcionalidades de demostración según el perfil elegido.
-
-También se incluye [`demo-sin-instalar.html`](demo-sin-instalar.html), una versión autocontenida del portal que se puede abrir directamente.
+1. Descargá el repositorio desde **Code → Download ZIP** y extraé el contenido.
+2. Para usar la versión sin instalación, abrí [`demo-sin-instalar.html`](demo-sin-instalar.html) directamente con el navegador.
+3. Para ejecutar el código fuente modularizado, abrí una terminal en la raíz del repositorio y ejecutá `python -m http.server 8000 --directory docs`. Después entrá a `http://localhost:8000`.
+4. Seleccioná **Personal SeCyT**, **Director** o **Investigador**.
+5. Usá el botón **Completar** o la clave `Demo2026` para probar los módulos habilitados según el perfil.
 
 **Funcionamiento:** frontend estático desarrollado con HTML, CSS y JavaScript. Los registros de prueba se guardan en el almacenamiento local de ese navegador (`localStorage`); la selección de sesión usa `sessionStorage`. No hay API, servidor, base de datos compartida ni credenciales reales. **No ingreses información personal o institucional sensible.**
+
+[Arquitectura y límites del prototipo](ARQUITECTURA.md) · [Pruebas automatizadas](tests/perfiles.spec.js) · [Historial de versiones](CHANGELOG.md)
 
 ### Organización del código
 
@@ -104,12 +106,17 @@ docs/
 ├── css/
 │   └── styles.css      # Presentación visual
 ├── js/
-│   └── app.js          # Interacciones y lógica de demostración
+│   ├── app.js          # Vistas y lógica del portal
+│   └── modules/
+│       ├── config.js   # Perfiles y catálogos
+│       └── helpers.js  # Utilidades compartidas
 ├── assets/             # Recursos gráficos
 └── capturas/           # Imágenes para la documentación
 ```
 
 El archivo [`demo-sin-instalar.html`](demo-sin-instalar.html) es una **copia autocontenida para distribución**, no el código fuente que se mantiene y edita. Las funciones de acceso y persistencia siguen siendo simuladas.
+
+Las pruebas en `tests/` verifican navegación de los tres perfiles con Playwright y se ejecutan automáticamente mediante GitHub Actions.
 
 ### Demostración publicada con GitHub Pages
 
