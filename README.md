@@ -8,14 +8,13 @@ Ingeniería en Sistemas de Información · UTN Facultad Regional San Francisco �
 ![Proyecto académico](https://img.shields.io/badge/Proyecto-acad%C3%A9mico-24364B?style=flat-square)
 ![BPMN](https://img.shields.io/badge/Modelado-BPMN-0F766E?style=flat-square)
 ![UML](https://img.shields.io/badge/An%C3%A1lisis-UML-4F46E5?style=flat-square)
-![Frontend](https://img.shields.io/badge/Prototipo-HTML%20%7C%20CSS%20%7C%20JavaScript-EA580C?style=flat-square)
+![Tecnologías del prototipo](https://img.shields.io/badge/Prototipo-HTML%20%7C%20CSS%20%7C%20JavaScript-EA580C?style=flat-square)
 
 **De entrevistas y relevamiento de procesos a modelos de análisis y un prototipo web interactivo.**
 
 </div>
 
-> [!IMPORTANT]
-> **Proyecto académico no oficial.** Se elaboró como propuesta para la asignatura Análisis de Sistemas de Información. No es un sistema implementado ni operado por SeCyT/UTN. La información del prototipo es ficticia, el acceso es simulado y no existe una base de datos ni una autenticación institucional reales.
+> **Aviso importante — proyecto académico no oficial.** Se elaboró como propuesta para la asignatura Análisis de Sistemas de Información. No es un sistema implementado ni operado por SeCyT/UTN. La información del prototipo es ficticia, el acceso es simulado y no existe una base de datos ni una autenticación institucional reales.
 
 ![Vista de listado de grupos de I+D](docs/capturas/listado-grupos.png)
 
@@ -83,7 +82,7 @@ El portal permite recorrer una **demostración de interfaz con perfiles diferenc
 
 ### Ejecutarlo en tu computadora
 
-1. Descargá el repositorio desde **Code → Download ZIP** y extraelo.
+1. Descargá el repositorio como archivo ZIP desde GitHub y extraé su contenido.
 2. Abrí [`docs/index.html`](docs/index.html) con tu navegador.
 3. Seleccioná **Personal SeCyT**, **Director** o **Investigador**.
 4. Usá el botón **Completar** o ingresá la clave de prueba **`Demo2026`**.
@@ -91,15 +90,15 @@ El portal permite recorrer una **demostración de interfaz con perfiles diferenc
 
 También se incluye [`demo-sin-instalar.html`](demo-sin-instalar.html), una versión autocontenida del portal que se puede abrir directamente.
 
-**Funcionamiento:** frontend estático en HTML, CSS y JavaScript. Los registros de prueba se guardan en el almacenamiento local de ese navegador (`localStorage`); la selección de sesión usa `sessionStorage`. No hay API, servidor, base de datos compartida ni credenciales reales. **No ingreses información personal o institucional sensible.**
+**Funcionamiento:** interfaz web estática desarrollada con HTML, CSS y JavaScript. Los registros de prueba se guardan en el almacenamiento local de ese navegador (`localStorage`); la selección de sesión usa `sessionStorage`. No hay API, servidor, base de datos compartida ni credenciales reales. **No ingreses información personal o institucional sensible.**
 
 ### Publicación opcional con GitHub Pages
 
 El sitio está preparado dentro de `docs/`. Para alojar la demo públicamente:
 
-1. Abrí **Settings → Pages** en este repositorio.
-2. En **Build and deployment**, elegí **Deploy from a branch**.
-3. Seleccioná la rama `main`, carpeta **`/docs`**, y guardá.
+1. Entrá en la **configuración del repositorio** y buscá la sección **Pages**.
+2. En **Compilación y publicación**, elegí la opción **Publicar desde una rama**.
+3. Seleccioná la rama `main` y la carpeta **`/docs`**; después guardá los cambios.
 4. GitHub te mostrará la URL pública cuando termine la publicación.
 
 ## 04 · Requisitos y modelos de análisis
