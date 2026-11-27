@@ -12,6 +12,8 @@ Ingeniería en Sistemas de Información · UTN Facultad Regional San Francisco �
 
 **De entrevistas y relevamiento de procesos a modelos de análisis y un prototipo web interactivo.**
 
+[![Ver demostración](https://img.shields.io/badge/Ver%20demostraci%C3%B3n-Abrir%20prototipo-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://nicolaseschoyez.github.io/secyt-gestion-id/)
+
 </div>
 
 > **Aviso importante — proyecto académico no oficial.** Se elaboró como propuesta para la asignatura Análisis de Sistemas de Información. No es un sistema implementado ni operado por SeCyT/UTN. La información del prototipo es ficticia, el acceso es simulado y no existe una base de datos ni una autenticación institucional reales.
@@ -109,14 +111,13 @@ docs/
 
 El archivo [`demo-sin-instalar.html`](demo-sin-instalar.html) es una **copia autocontenida para distribución**, no el código fuente que se mantiene y edita. Las funciones de acceso y persistencia siguen siendo simuladas.
 
-### Publicación opcional con GitHub Pages
+### Demostración publicada con GitHub Pages
 
-El sitio está preparado dentro de `docs/`. Para alojar la demo públicamente:
+La versión web se publica desde la carpeta `docs/` de la rama `main`:
 
-1. Abrí **Settings → Pages** en este repositorio.
-2. En **Build and deployment**, elegí **Deploy from a branch**.
-3. Seleccioná la rama `main` y la carpeta **`/docs`**; después guardá los cambios.
-4. GitHub te mostrará la URL pública cuando termine la publicación.
+**[Abrir el prototipo interactivo de SeCyT](https://nicolaseschoyez.github.io/secyt-gestion-id/)**
+
+El despliegue se actualiza desde GitHub Pages cuando se publican cambios en el repositorio. El portal es una demostración académica sin autenticación ni base de datos institucional.
 
 ## 04 · Requisitos y modelos de análisis
 
