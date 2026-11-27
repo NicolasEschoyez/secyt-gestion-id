@@ -41,3 +41,23 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Ejecutar pruebas de interfaz
         run: npm test
+
+  publicar_version:
+    name: Publicar versión estable
+    needs: verificar
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Obtener repositorio
+        uses: actions/checkout@v4
+      - name: Crear release v1.0.0 si todavía no existe
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            echo "La versión v1.0.0 ya existe."
+          else
+            gh release create v1.0.0 --target "$GITHUB_SHA" --title "SeCyT v1.0.0 · Demostración académica" --notes-file CHANGELOG.md --latest
+          fi
